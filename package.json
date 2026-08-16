@@ -1,0 +1,22 @@
+{
+  "name": "playwright-e2e-project",
+  "version": "1.0.0",
+  "description": "\"# Playwright-E2E-Project\"",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gokulnath-Sivasankaran/Playwright-E2E-Project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Gokulnath-Sivasankaran/Playwright-E2E-Project/issues"
+  },
+  "homepage": "https://github.com/Gokulnath-Sivasankaran/Playwright-E2E-Project#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "@types/node": "^26.2.0"
+  }
+}
